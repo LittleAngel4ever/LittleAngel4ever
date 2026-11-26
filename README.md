@@ -13,7 +13,7 @@ I am passionate about leveraging **Python** for data-driven and machine learning
 - 💻 **Systems:** Deep dive into Operating Systems architecture and low-level concepts.
 - 🏢 **Professional:** Proudly contributing at Oracle Corporation, Austin, TX.
 - 💬 **Ask me about:** Python, AI/ML pipelines, financial data mapping, or system design.
-- 🌐 **Portfolio:** [littleangel4ever.github.io](https://littleangel4ever.github.io/) *(замените на вашу реальную ссылку, если есть)*
+- 🌐 **Portfolio:** [littleangel4ever.github.io](https://littleangel4ever.github.io/)
 
 ---
 
